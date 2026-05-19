@@ -1,0 +1,6 @@
+{
+  "name": "Bloom: Aesthetic Finance",
+  "description": "A beautiful pink pastel finance tracker for modern students and young professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
